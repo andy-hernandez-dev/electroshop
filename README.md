@@ -108,5 +108,5 @@ Proyecto de desarrollo web orientado al comercio electrónico, utilizando el fra
 **Tipo:** Aplicación web de comercio electrónico.  
 **Backend:** Python y Django.  
 **Base de datos:** SQLite.  
-**Frontend:** JavaScript.
+**Frontend:** HTML, CSS, Bootstrap.
 
