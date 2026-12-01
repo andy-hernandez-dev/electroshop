@@ -9,7 +9,8 @@ ElectroShop es una aplicación web de comercio electrónico desarrollada con Pyt
 - **Python:** lenguaje de programación principal.
 - **Django:** framework para el desarrollo del backend y la aplicación web.
 - **SQLite:** sistema de gestión de base de datos.
-- **JavaScript:** programación e interactividad del lado del cliente.
+- **Bootstrap:** librería css utilizada.
+  
 
 ## 🎮 Categorías de productos
 
